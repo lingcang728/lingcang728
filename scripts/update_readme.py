@@ -11,7 +11,6 @@ OWNER = "lingcang728"
 REPOS = {
     "ZeppBridge": "ZeppBridge",
     "MouseInsight": "Mouse Insight",
-    "ImmersiveReader": "ImmersiveReader",
     "KeyStats": "KeyStats",
 }
 SHOWN = 5
