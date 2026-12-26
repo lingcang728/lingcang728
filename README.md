@@ -43,6 +43,13 @@ ZeppBridge keeps Zepp / Amazfit health data on your computer, lets you explore e
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-valley-dark.webp"><img src="assets/shot-valley-light.webp" alt="Valley's insights page with a year of dictation activity, shown with demo data"></picture>
+<br><b>Valley</b>
+<br>Chinese dictation for Windows. Speech is recognised offline on your own GPU, then typed at your cursor. Not public yet; shown with demo data.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://houroute.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shot-houroute-dark.webp"><img src="assets/shot-houroute-light.webp" alt="Houroute screenshot"></picture></a>
 <br><b><a href="https://houroute.com">Houroute</a></b>
