@@ -12,7 +12,7 @@ More on [lingcang.page](https://lingcang.page) · say hi on [X @LincLogic](https
 
 ZeppBridge keeps Zepp / Amazfit health data on your computer, lets you explore every trend, hands it to the AI you already use, and sends training plans back to your watch. Windows, with macOS and Linux in preview. MIT.
 
-<p><!-- v:ZeppBridge --><a href="https://github.com/lingcang728/ZeppBridge/releases/tag/v3.4.1"><code>v3.4.1</code></a><!-- /v --> · <!-- stars:ZeppBridge -->★ 326<!-- /stars --> · <a href="https://zeppbridge.com">Live demo</a> · <a href="https://github.com/lingcang728/ZeppBridge">Source</a></p>
+<p><!-- v:ZeppBridge --><a href="https://github.com/lingcang728/ZeppBridge/releases/tag/v3.4.1"><code>v3.4.1</code></a><!-- /v --> · <!-- stars:ZeppBridge -->★ 327<!-- /stars --> · <a href="https://zeppbridge.com">Live demo</a> · <a href="https://github.com/lingcang728/ZeppBridge">Source</a></p>
 
 <table>
 <tr>
