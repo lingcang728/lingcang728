@@ -12,7 +12,7 @@ More on [lingcang.page](https://lingcang.page) · say hi on [X @LincLogic](https
 
 ZeppBridge keeps Zepp / Amazfit health data on your computer, lets you explore every trend, hands it to the AI you already use, and sends training plans back to your watch. Windows, with macOS and Linux in preview. MIT.
 
-<p><!-- v:ZeppBridge --><a href="https://github.com/lingcang728/ZeppBridge/releases/tag/v3.4.1"><code>v3.4.1</code></a><!-- /v --> · <!-- stars:ZeppBridge -->★ 328<!-- /stars --> · <a href="https://zeppbridge.com">Live demo</a> · <a href="https://github.com/lingcang728/ZeppBridge">Source</a></p>
+<p><!-- v:ZeppBridge --><a href="https://github.com/lingcang728/ZeppBridge/releases/tag/v3.5.0"><code>v3.5.0</code></a><!-- /v --> · <!-- stars:ZeppBridge -->★ 329<!-- /stars --> · <a href="https://zeppbridge.com">Live demo</a> · <a href="https://github.com/lingcang728/ZeppBridge">Source</a></p>
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ ZeppBridge keeps Zepp / Amazfit health data on your computer, lets you explore e
 ### Latest releases
 
 <!-- releases -->
-- [ZeppBridge v3.4.1](https://github.com/lingcang728/ZeppBridge/releases/tag/v3.4.1) · 2026-12-14
+- [ZeppBridge v3.5.0](https://github.com/lingcang728/ZeppBridge/releases/tag/v3.5.0) · 2026-12-28
 - [Mouse Insight v0.3.0](https://github.com/lingcang728/MouseInsight/releases/tag/v0.3.0) · 2026-09-22
 - [KeyStats v1.1.1](https://github.com/lingcang728/KeyStats/releases/tag/v1.1.1) · 2026-01-21
 <!-- /releases -->
